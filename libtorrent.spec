@@ -7,7 +7,7 @@
 
 Name:		libtorrent
 Version:	0.16.29
-Release:	1
+Release:	2
 Summary:	BitTorrent library written in C++ for *nix
 License:	GPLv2+
 Group:		Networking/File transfer
@@ -47,6 +47,7 @@ Summary:	BitTorrent library written in C++ for *nix
 Group:		System/Libraries
 Provides:	%{name} = %{EVRD}
 Obsoletes:	%{oldlibname} < %{EVRD}
+Obsoletes:	%mklibname torrent 21 < 0.14
 
 %description -n %libname
 LibTorrent is a BitTorrent library written in C++ for *nix. It is designed to
