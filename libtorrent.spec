@@ -1,5 +1,6 @@
 %define major 57
 %define oldlibname %mklibname torrent 40
+%define oldlib21 %mklibname torrent 21
 %define libname %mklibname torrent
 %define libnamedev %mklibname -d torrent
 
@@ -47,7 +48,7 @@ Summary:	BitTorrent library written in C++ for *nix
 Group:		System/Libraries
 Provides:	%{name} = %{EVRD}
 Obsoletes:	%{oldlibname} < %{EVRD}
-Obsoletes:	%mklibname torrent 21 < 0.14
+Obsoletes:	%{oldlib21} < 0.14
 
 %description -n %libname
 LibTorrent is a BitTorrent library written in C++ for *nix. It is designed to
