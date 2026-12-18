@@ -1,4 +1,4 @@
-%define major 57
+%define major 58
 %define oldlibname %mklibname torrent 40
 %define oldlib21 %mklibname torrent 21
 %define libname %mklibname torrent
@@ -7,8 +7,8 @@
 #define _disable_lto 1
 
 Name:		libtorrent
-Version:	0.16.29
-Release:	2
+Version:	0.16.30
+Release:	1
 Summary:	BitTorrent library written in C++ for *nix
 License:	GPLv2+
 Group:		Networking/File transfer
